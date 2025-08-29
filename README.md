@@ -47,19 +47,12 @@ Automated ZFS Boot Environment (snapshot) creation and retention management for 
 
 ## ⚡ Quick Installation
 
-### Option 1: One-Line Install (Recommended)
-```bash
-curl -sSL https://raw.githubusercontent.com/yourusername/opnsense-zfs-snapshots/main/install.sh | sh
-```
-
-### Option 2: Manual Installation
+### Manual Installation
 
 1. **SSH into your OPNsense system** or use Diagnostics > Command Prompt in the Web GUI
 
 2. **Download and run the installation script:**
 ```bash
-# Download the complete setup
-fetch https://raw.githubusercontent.com/yourusername/opnsense-zfs-snapshots/main/zfs_snapshot_setup.sh
 
 # Make executable and run
 chmod +x zfs_snapshot_setup.sh
